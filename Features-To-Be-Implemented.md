@@ -6,6 +6,7 @@ Marks:
 * G = GMQCC
 * V = vanilla (qcc)
 
+Features:
 * ☐ Preprocessor support (FG)
   * ☐ `#define` (FG)
     * ☐ simple macro values `#define NAME VALUE` (FG)
