@@ -16,6 +16,6 @@ Features:
 * ☐ new-style progs.src support (F) (need to check G) [requires `☐ Preprocessor support`, `☐ #include`]
   * `#output` (F)
   * progs.src parsed as if it was a regular QC file & is implicitly the "entry point" (first and only QC file to parse, everything else is included via this file)
-* ☑ Ternary operator support `a ? b : c` (FG)
-  * ☑ Shorthand ternary operator support `a ?: b` (F) (need to check G)
+* ☐ Ternary operator support `a ? b : c` (FG)
+  * ☐ Shorthand ternary operator support `a ?: b` (F) (need to check G)
   * ☐ b and c must be the same type (FG)
